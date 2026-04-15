@@ -1,14 +1,33 @@
 # Entry Level Java Challenge
 
-## 🚀 Overview
-This project is a Spring Boot REST API for managing employees.
+Hi,  
+This is my solution for the Entry Level Java Challenge.
 
-## ⚙️ Tech Stack
-- Java
-- Spring Boot
-- Gradle
+I built a simple REST API using Spring Boot that allows basic employee management. The goal was to keep the implementation clean and follow a standard layered architecture (Controller → Service → Repository).
 
-## 📌 Endpoints
+---
+
+## What this project does
+
+The API supports:
+
+- Creating a new employee  
+- Fetching all employees  
+- Fetching a specific employee by UUID  
+
+The data is stored in-memory using a HashMap, so no database setup is required.
+
+---
+
+## Tech Stack
+
+- Java  
+- Spring Boot  
+- Gradle  
+
+---
+
+## API Endpoints
 
 ### Get all employees
 GET /api/v1/employee
@@ -19,10 +38,13 @@ GET /api/v1/employee/{uuid}
 ### Create employee
 POST /api/v1/employee
 
-## 🧪 Sample Request
+---
+
+## Sample Request
 
 POST /api/v1/employee
 
+```json
 {
   "firstName": "Krish",
   "lastName": "Raj",
@@ -33,8 +55,5 @@ POST /api/v1/employee
   "email": "krish@gmail.com",
   "contractHireDate": "2024-01-01T00:00:00Z"
 }
+```
 
-## ▶️ Run Project
-
-```bash
-./gradlew bootRun
